@@ -1,0 +1,59 @@
+/* Container geral do app */
+.app-container {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Título */
+.app-container h1 {
+  margin-bottom: 20px;
+}
+
+/* Layout principal do jogo (tabuleiro + histórico) */
+.game {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Área do tabuleiro */
+.game-board {
+}
+
+/* Área das informações (histórico) */
+.game-info {
+  text-align: left;
+}
+
+/* Status do jogo (quem joga / vencedor) */
+.status {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Linha do tabuleiro */
+.board-row {
+  display: flex;
+}
+
+/* Cada quadrado do jogo */
+.square {
+  width: 60px;
+  height: 60px;
+  background: #fff;
+  border: 1px solid #999;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 60px;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Botões do histórico */
+.game-info button {
+  margin-bottom: 5px;
+}
